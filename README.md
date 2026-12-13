@@ -43,6 +43,8 @@ Or install via the Skills CLI:
 npx skills add arm-pz/wordsmith --skill wordsmith
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/wordsmith
+
 For Claude Code specifically:
 
 ```bash
